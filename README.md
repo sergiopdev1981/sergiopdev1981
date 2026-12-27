@@ -21,7 +21,7 @@
 
 *   **💻 Software Development:** Backend Developer focused on building resilient, scalable, and concurrent distributed systems. Experienced in microservices, event-driven architecture, and containerized environments.
 *   **🤖 AI Focus (Exploring & Learning):** Actively stepping into the AI ecosystem. Currently learning how to integrate AI capabilities, automated workflows, and LLM APIs into robust backend infrastructures.
-*   **🌏 Languages & Logic:** Blending technical reading in **English (B1)** with the systematic study of **Mandarin Chinese (HSK 2)**. Fascinated by language structures and logical patterns, both in code and linguistics.
+*   **🌏 Languages & Logic:** Blending technical reading in **English (B1)** with the systematic study of **Mandarin Chinese (HSK 3)**. Fascinated by language structures and logical patterns, both in code and linguistics.
 *   **🥁 Beyond the Code:** Musician. Ramones fan by blood, Blackpink listener by choice. 
 
 ---
