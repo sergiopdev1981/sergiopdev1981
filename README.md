@@ -62,4 +62,4 @@ Expresiones diarias, práctica con IA, y preguntas organizadas por niveles HSK.
 *   💞️ **Open to collaborate on:** Backend systems, foundational AI integrations, cloud-native solutions, and DevOps.
 *   📫 **Reach out:** Open an issue right here in this profile or let's connect!
 
-谢谢大家！ Let's build something solid.
+谢谢大家！ Let's build something for everyone (and free).
