@@ -4,9 +4,16 @@
 [![Docker](https://img.shields.io/badge/Docker-ready-blue?logo=docker)](https://www.docker.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-db-blue?logo=postgresql)](https://www.postgresql.org/)
 [![NATS](https://img.shields.io/badge/NATS-messaging-brightgreen?logo=natsdotio)](https://nats.io/)
+[![APIs](https://img.shields.io/badge/APIs-RESTful-orange?logo=fastapi)](https://fastapi.tiangolo.com/)
+[![DevOps](https://img.shields.io/badge/DevOps-CI%2FCD-blueviolet?logo=githubactions)](https://github.com/features/actions)
+[![Cloud](https://img.shields.io/badge/Cloud-Ready-9cf?logo=icloud)](https://en.wikipedia.org/wiki/Cloud_computing)
+[![Scripting](https://img.shields.io/badge/Scripting-Bash%2FPython-yellow?logo=gnubash)](https://www.gnu.org/software/bash/)
+[![Drumming](https://img.shields.io/badge/Drumming-%F0%9F%A5%81-lightgrey)](#-about-me)
+[![Mandarin Chinese](https://img.shields.io/badge/Mandarin-Chinese-red)](#-about-me)
 
 # 👋 Hi, I’m @sergiopdev1981
-### Software Developer | Backend & AI Integration
+
+### Software Developer | Backend & AI Integration | Musician | Mandarin Chinese Student
 
 ---
 
@@ -35,9 +42,9 @@
 ## 📦 Featured Projects
 
 ### [nats-micro-postgres](https://github.com/sergiopdev1981/nats-micro-postgres)
-[![Go](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go)](https://golang.org)
+[![Go](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go)](https://go.dev/)
 [![NATS](https://img.shields.io/badge/NATS-messaging-27AAE1?logo=natsdotio)](https://nats.io)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-db-4169E1?logo=postgresql)](https://postgresql.org)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-db-4169E1?logo=postgresql)](https://www.postgresql.org/)
 
 Microservices in Go communicating via NATS with PostgreSQL persistence.  
 User CRUD operations — each service is independent and communicates exclusively through NATS subjects.
