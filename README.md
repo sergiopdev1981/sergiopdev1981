@@ -41,14 +41,6 @@
 
 ## 📦 Featured Projects
 
-### [nats-micro-postgres](https://github.com/sergiopdev1981/nats-micro-postgres)
-[![Go](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go)](https://go.dev/)
-[![NATS](https://img.shields.io/badge/NATS-messaging-27AAE1?logo=natsdotio)](https://nats.io)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-db-4169E1?logo=postgresql)](https://www.postgresql.org/)
-
-Microservices in Go communicating via NATS with PostgreSQL persistence.  
-User CRUD operations — each service is independent and communicates exclusively through NATS subjects.
-
 ### [estudiandomandarin](https://github.com/sergiopdev1981/estudiandomandarin)
 [![Estado](https://img.shields.io/badge/status-active-2ea44f)](https://github.com/sergiopdev1981/estudiandomandarin)
 [![Mandarín](https://img.shields.io/badge/mandar%C3%ADn-%E4%B8%AD%E6%96%87-e63946)](https://github.com/sergiopdev1981/estudiandomandarin)
